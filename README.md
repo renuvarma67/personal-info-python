@@ -30,6 +30,6 @@ The program is beginner-friendly and suitable for academic assignments and pract
 ## ▶️ How to Run the Program
 1. Install Python on your system.
 2. Install Jupyter Notebook or use Google Colab.
-3. Open the file 'P1-Printing details.ipynb'.
+3. Open the file 'https://github.com/renuvarma67/personal-info-python/blob/main/P1-Printing%20details.ipynb'.
 4. Run the cells to execute the program.
 5. Enter the required personal details when prompted.
